@@ -1,0 +1,48 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    background-color: #EEF4FA;
+
+}
+
+#countNumber{
+    font-size: 90px;
+    color: red;
+    font-weight: 600;
+
+}
+#count{
+     letter-spacing: 5px;
+    font-size: 50px;
+    font-weight: 700;
+}
+.buttens{
+    word-spacing: 10px;
+}
+button{
+    background-color: transparent;
+    font-size: 17px;
+   letter-spacing: 5px;
+   padding: 7px 10px;
+   border: 3px solid black;
+   border-radius: 10px;
+   
+}
+button:hover{
+    transform: translatey(-10px);
+    box-shadow: 5px 5px 15px 5px rgba(0,0,0,0.22);
+
+}
